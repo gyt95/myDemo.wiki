@@ -1,1 +1,0 @@
-http://youmightnotneedjquery.com/
