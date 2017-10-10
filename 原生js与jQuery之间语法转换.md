@@ -1,3 +1,3 @@
 http://youmightnotneedjquery.com/
 
-偶尔忘记回来查查~
+偶尔忘记就回来查查~
