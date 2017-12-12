@@ -1,0 +1,1 @@
+https://zfanw.com/blog/ios-safari-click-not-working.html
