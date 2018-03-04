@@ -49,3 +49,14 @@ ps cc的蓝湖自动切图插件教程：http://www.ui.cn/detail/283219.html
                 }
             })
 上传图片依然只能使用type[file]按钮进行上传，在其结构上使用事件绑定指令v-change绑定方法，imageChage，通过执行Api FileReader来读取图片并创建，将图片数据保存在result数组中，通过v-for遍历此数组渲染出小图列表，当删除图片时，只需要通过splice切割数组即可以删除该图，同时渲染出当前列表，而且绑定在这个dom结构上的事件也会在删除的同时被销毁。
+  
+  
+  let name = 'panda'
+        let obj = {
+            name: 'koala',
+            getName() {
+                return this.name
+            }
+        }
+        let test = obj.getName
+        console.log(test()) // 空？为什么不是panda？
