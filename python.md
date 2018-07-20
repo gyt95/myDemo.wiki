@@ -13,3 +13,6 @@ Python是解释语言，程序写起来非常方便，写程序方便对做机�
 Python的开发生态成熟，有很多现有库可以用。相比而言，Lua虽然也是解释语言，甚至有LuaJIT这种神器加持，但其本身很难做到Python这样。
 
 Python效率超高，解释语言的发展已经大大超过许多人的想象。毫无疑问使用Python语言的企业将会越来越多，Python程序猿的人才缺口也将越来越大，认准时机，把握机遇。
+
+  
+http://www.cnblogs.com/tomato0906/articles/5747239.html
