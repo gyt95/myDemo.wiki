@@ -5,7 +5,9 @@ Welcome to the myDemo wiki!
 ps cc的蓝湖自动切图插件教程：http://www.ui.cn/detail/283219.html  
 蓝湖官网：https://lanhuapp.com/ps/
 
-
+  
+https://segmentfault.com/q/1010000011072835  
+  
 图片上传的话功能点上会相对比较多总结整理的话
 
 上传图片
