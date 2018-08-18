@@ -5,6 +5,38 @@ Welcome to the myDemo wiki!
 ps cc的蓝湖自动切图插件教程：http://www.ui.cn/detail/283219.html  
 蓝湖官网：https://lanhuapp.com/ps/
 
+
+iconfont使用步骤：
+```
+1.生成在线链接//fsdfadsfasf.css 
+
+2.拷贝项目下面生成的font-face
+@font-face {
+    font-family: 'iconfont';
+    src: url('iconfont.eot');
+    src: url('iconfont.eot?#iefix') format('embedded-opentype'),
+    url('iconfont.woff') format('woff'),
+    url('iconfont.ttf') format('truetype'),
+    url('iconfont.svg#iconfont') format('svg');
+}  
+将在线链接.css前缀，替换掉所有iconfont
+
+3.定义使用iconfont的样式
+.iconfont{
+    font-family:"iconfont" !important;
+    font-size:16px;font-style:normal;
+    -webkit-font-smoothing: antialiased;
+    -webkit-text-stroke-width: 0.2px;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+4.挑选相应图标并获取字体编码，应用于页面
+<i class="iconfont">&#x33;</i>
+
+// PS:也可以在里面的使用帮助中找到相关步骤说明
+```
+    
+===================================================  
   
 https://segmentfault.com/q/1010000011072835  
   
