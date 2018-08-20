@@ -4,8 +4,9 @@ Welcome to the myDemo wiki!
 国外JavaScript库CDN：http://cdnjs.cloudflare.com  
 ps cc的蓝湖自动切图插件教程：http://www.ui.cn/detail/283219.html  
 蓝湖官网：https://lanhuapp.com/ps/
-
-
+  
+https://babeljs.io/docs/en/learn/
+  
 iconfont使用步骤：
 ```
 1.生成在线链接//fsdfadsfasf.css 
