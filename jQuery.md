@@ -5,7 +5,22 @@
 技巧：  
 [应该知道的jquery 细节](http://www.jqhtml.com/6408.html)
    
+#### jQuery个别API
+```
+$(selector).parent()  找上一级父元素  
+$(selector).parents() 向上找，找到所有符合的父元素  
+$(selector).children() 下一级孩子元素，不包括子孙节点  
+$(selector).find() 向下一直找，返回所有符合的元素（孩子/子孙）  
+即$('p').find('span')相当于$('p span')，所以如果用find()的话，一般还要结合eq(x)来指定第几个子元素，才等同于children()效果  
   
+其他  
+$(selector).prev() 返回上一个兄弟节点  
+$(selector).next() 返回下一个兄弟节点  
+$(selector).siblings()，返回兄弟姐妹节点，不分前后  
+  
+prevAll()和nextAll()很少用到，就是上/下一个所有兄弟节点  
+    
+```
 #### jQuery的eq(0)和get(0)区别：
   
 eq(0)返回jQuery对象，能调用jQuery方法，get(0)返回的是js对象，无法调用jQuery方法。  
