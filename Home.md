@@ -7,6 +7,8 @@ ps cc的蓝湖自动切图插件教程：http://www.ui.cn/detail/283219.html
   
 https://babeljs.io/docs/en/learn/
   
+https://github.com/vuejs/awesome-vue/blob/master/CONTRIBUTING.md  
+  
 iconfont使用步骤：
 ```
 1.生成在线链接//fsdfadsfasf.css 
