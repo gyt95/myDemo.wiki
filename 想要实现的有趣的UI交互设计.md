@@ -2,10 +2,18 @@
 
 于是我搜索了资料，发现了一些网站专门就收集这些优质交互设计图的，我也很想试着在web前端里实现。 
   
-有两个网址，一个是我现在比较常去的网站，一个是豆瓣用户总结的十个设计网站。
+我现在比较常去的网站，一个是豆瓣用户总结的十个设计网站。
    
 https://uimovement.com/  
+https://codepen.io/topics/ui-pattern  
+  
+其他：  
+https://littlebigdetails.com/#_=_
+
+汇总：  
+https://baijiahao.baidu.com/s?id=1616591177600259852&wfr=spider&for=pc  
 https://www.douban.com/note/671984125/    
+
   
 下面是部分我比较喜欢的交互设计，会试着去实现，回来做标记“完成”  
 ```
