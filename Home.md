@@ -2,10 +2,9 @@ Welcome to the myDemo wiki!
 
 2020.3.18
 
-引申的问题：
-1.fs.readFile/writeFile和fs.createReadStream/WriteStream都是IO，有什么区别？已知的是stream可以分块读取和输出，应用场景区别是？  
-2.Node.js Streams文件读写操作详解
-3.
+引申的问题：  
+1.fs.readFile/writeFile和fs.createReadStream/WriteStream都是IO，有什么区别？已知的是stream可以分块读取和输出，应用场景区别是？    
+2.Node.js Streams文件读写操作详解  
 
 ====
 
