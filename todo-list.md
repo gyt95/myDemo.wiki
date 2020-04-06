@@ -2,4 +2,5 @@
 - [ ] 做一个基于electron的应用（内容：目前想到的是音乐、数据图表管理、记事；看是用electron还是用vue-electron，前者是js）
 - [ ] 做一个electron的后台（electron应用需要连接数据库）
 - [ ] 用Python和Node分别做点有意思的项目
-- [ ] ...
+- [ ] 实现一个固定表头表列的表格（查看下elementUI和antdesign分别是如何实现的，如何做到高性能，数据量大时不出现卡顿）
+- [ ] 
