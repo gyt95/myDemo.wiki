@@ -1,0 +1,1 @@
+按Ctrl+Shift+P调出搜索栏, 输入setting,找到Open Settings(JSON),在其中添加一行"markdown.preview.breaks":true.问题解决.
